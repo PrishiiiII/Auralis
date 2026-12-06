@@ -40,3 +40,16 @@ storyForm.addEventListener("submit", function(event) {
       "Unable to save your piece in this browser. Please try again.";
   }
 });
+
+/* AURALIS custom cursor */
+
+if (window.matchMedia("(pointer: fine)").matches) {
+  const bubble = document.createElement("div");
+  bubble.className = "auralis-cursor";
+  document.body.appendChild(bubble);
+
+  document.addEventListener("pointermove", function(event) {
+    bubble.style.left = event.clientX + "px";
+    bubble.style.top = event.clientY + "px";
+  });
+}
