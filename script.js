@@ -41,15 +41,29 @@ storyForm.addEventListener("submit", function(event) {
   }
 });
 
-/* AURALIS custom cursor */
+
+/* AURALIS floating flower cursor */
 
 if (window.matchMedia("(pointer: fine)").matches) {
-  const bubble = document.createElement("div");
-  bubble.className = "auralis-cursor";
-  document.body.appendChild(bubble);
+  const flower = document.createElement("div");
+  flower.className = "flower-cursor";
+  flower.textContent = "✿";
+  document.body.appendChild(flower);
 
   document.addEventListener("pointermove", function(event) {
-    bubble.style.left = event.clientX + "px";
-    bubble.style.top = event.clientY + "px";
+    flower.style.left = event.clientX + "px";
+    flower.style.top = event.clientY + "px";
+
+    if (Math.random() > 0.88) {
+      const sparkle = document.createElement("span");
+      sparkle.className = "flower-sparkle";
+      sparkle.textContent = Math.random() > 0.5 ? "✿" : "✧";
+      sparkle.style.left = event.clientX + "px";
+      sparkle.style.top = event.clientY + "px";
+
+      document.body.appendChild(sparkle);
+      setTimeout(() => sparkle.remove(), 700);
+    }
   });
 }
+
