@@ -3,7 +3,7 @@
 // AURALIS — SUPABASE CONNECTION
 // =====================================
 
-const SUPABASE_URL = "https://omxdfxwxkwpjynbgwapc.supabase.co/rest/v1/";
+const SUPABASE_URL = "https://omxdfxwxkwpjynbgwapc.supabase.co";
 const SUPABASE_KEY = "sb_publishable_qjhgJ4X4N-Bt2Wu94QrQ8w_RT3iYHHG";
 
 const db = window.supabase.createClient(
