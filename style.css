@@ -349,3 +349,25 @@ footer {
     }
   }
 }
+/* AURALIS PUBLIC ARCHIVE */
+
+#archiveMessages {
+    margin-top: 35px;
+}
+
+#archiveMessages .collection-card {
+    cursor: default;
+    overflow-wrap: anywhere;
+}
+
+#archiveMessages .collection-card p {
+    white-space: pre-wrap;
+    line-height: 1.9;
+}
+
+#archiveMessages small {
+    color: var(--olive);
+    font-size: 11px;
+    margin-top: 15px;
+    display: block;
+}
