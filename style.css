@@ -380,28 +380,29 @@ footer {
 }
 
 .about-section h2 {
-  font-family: Georgia, serif;
-  font-size: 36px;
-  font-weight: normal;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 46px;
+  font-weight: 500;
+  line-height: 1.2;
   margin: 25px auto 40px;
   max-width: 650px;
 }
-
 .about-content {
-  max-width: 720px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1.8;
+  max-width: 760px;
   margin: auto;
-  line-height: 2;
-  font-size: 16px;
 }
-
 .about-content p {
   margin-bottom: 24px;
 }
 
 .about-ending {
-  font-family: Georgia, serif;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
   font-style: italic;
-  font-size: 19px;
+  line-height: 1.6;
 }
 
 .about-flower {
@@ -412,7 +413,8 @@ footer {
 }
 
 .about-signature {
-  font-family: Georgia, serif;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
   font-style: italic;
   color: #8b6c59;
 }
