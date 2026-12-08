@@ -371,3 +371,48 @@ footer {
     margin-top: 15px;
     display: block;
 }
+
+.about-section {
+  padding: 100px 12%;
+  text-align: center;
+  background: #f7efdf;
+  color: #5c3b3b;
+}
+
+.about-section h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: normal;
+  margin: 25px auto 40px;
+  max-width: 650px;
+}
+
+.about-content {
+  max-width: 720px;
+  margin: auto;
+  line-height: 2;
+  font-size: 16px;
+}
+
+.about-content p {
+  margin-bottom: 24px;
+}
+
+.about-ending {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 19px;
+}
+
+.about-flower {
+  display: block;
+  font-size: 28px;
+  color: #a66b78;
+  margin-top: 35px;
+}
+
+.about-signature {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #8b6c59;
+}
