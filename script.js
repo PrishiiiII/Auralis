@@ -22,8 +22,10 @@ const archive = document.getElementById("archiveMessages");
 async function loadArchive() {
     archive.textContent = "Opening the archive...";
 
-  const {error}=await db.from("archive_messages").insert([{title,category,content,status:"published"}]);
-        .order("created_at", { ascending: false });
+ const {data,error}=await db.from("archive_messages")
+  .select("id, title, category, content, created_at")
+  .eq("status","published")
+  .order("created_at", { ascending: false });
 
     if (error) {
         archive.textContent =
@@ -89,7 +91,7 @@ storyForm.addEventListener("submit", async function(event) {
             title: title,
             category: category,
             content: content,
-            status: "pending"
+            status: "published"
         }]);
 
     submitButton.disabled = false;
